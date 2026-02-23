@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+</head>
+<body>
+    <div id="area"><!-- <div id="area" onclick="clicar()" onmouseenter="entrar()" onmouseout="sair()"> -->
+        Interaja...
+    </div>
+
+    <script>
+        var a = window.document.getElementById('area')//esse objeto liga o elemento div id="area"
+        a.addEventListener('click', clicar);
+        a.addEventListener('mouseenter', entrar);
+        a.addEventListener('mouseout', sair);
+        
+        function clicar(){
+            a.innerText = 'Clicou!'//esse objeto muda o texto dentro da div
+        }
+        function entrar(){
+            a.innerText = 'Entrou!'//esse objeto muda o texto dentro da div
+        }
+        function sair(){
+            a.innerText = 'Saiu!'//esse objeto muda o texto dentro da div
+        }
+    </script>
+</body>
+</html>
