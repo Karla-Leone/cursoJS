@@ -1,2 +1,0 @@
-# cursoJS
-Curso de JavaScript 
